@@ -1,0 +1,1 @@
+You'll notice you're in a restricted bash, just launch a new bash, and you can just create a softlink to point md5sum point to /usr/bin/cat. Change PATH to include current directory and you should be done!

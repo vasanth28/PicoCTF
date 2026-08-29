@@ -1,0 +1,4 @@
+When you're prompted for what the crowd would sing, if you read the code carefully, you will notice that you can itinclude a second statement separated by semi-colon, you can pass a RETURN 0 to move the song line to 0, where the flag is. See below:
+
+Crowd: boo;RETURN 0
+

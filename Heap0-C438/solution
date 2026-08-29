@@ -1,0 +1,1 @@
+scanf is unbounded and overflows heap, input enough characters to overflow safe_var (> 32 characters)
